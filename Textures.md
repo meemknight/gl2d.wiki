@@ -46,7 +46,11 @@ Result:
 ![result](https://github.com/meemknight/photos/blob/master/example3.jpg)
 
 
+## Better Texture atlases
 
+Now texture atlases have a problem. If 2 neighboring elements are glued together it is possible for the pixels of the neighbor to leak into your element like this:
+
+![result](https://github.com/meemknight/photos/blob/master/example4.jpg)
 
 
 
