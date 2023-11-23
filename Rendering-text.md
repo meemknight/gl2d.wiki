@@ -19,5 +19,5 @@ f.createFromTTF(data, sizeOfData);
 
 Now you can render text!
 
-#
+## Functions
 
