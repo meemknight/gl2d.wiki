@@ -1,6 +1,6 @@
 Because I have many overloads, I will explain what each parameter and each function do.
 
-## functions
+## Functions
 
 - renderRectangle: renders a solid color rectangle or with a texture. The rotation is relevant to the object
 - renderRectangleAbsRotation: the rotation is relative to the screen rather than the object.
