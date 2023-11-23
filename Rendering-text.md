@@ -19,6 +19,10 @@ f.createFromTTF(data, sizeOfData);
 
 Now you can render text!
 
+---
+**Note that you have to call cleanup to clear the gpu data!**
+---
+
 ## Functions
 
 The origin will be the bottom left corner since it represents the line for the text to be drawn / the center of the text, as specified by the showInCenter parameter
