@@ -20,7 +20,7 @@ f.createFromTTF(data, sizeOfData);
 Now you can render text!
 
 ---
-**Note that you have to call cleanup to clear the gpu data!**
+**Note that you have to call cleanup to clear the gpu data!!!**
 ---
 
 ## Functions
