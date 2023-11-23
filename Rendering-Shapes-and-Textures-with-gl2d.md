@@ -29,7 +29,7 @@ renderer.renderRectangle(glm::vec4{200, 350, 25,25}, Colors_Orange);
 - rotationDegrees: rotation in degrees :(
 - textureCoords: the texture coords for the textures to be sampled from. Basically, we have a vec4 that describes the bottom left point and the top right point of the texture.
 
-Example:
+## Example:
 
 ![example](https://github.com/meemknight/photos/blob/master/example1.jpg)
 
