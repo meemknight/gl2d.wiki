@@ -10,4 +10,6 @@
 
 Note that the pixelated parameter basically means Nearest Neighbour filtering or Linear filtering.
 
-### **Note that you have to call cleanup to clear the gpu data!**
+---
+**Note that you have to call cleanup to clear the GPU data!**
+---
