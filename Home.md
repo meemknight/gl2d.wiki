@@ -47,6 +47,16 @@ gl2d::setErrorFuncCallback(yourCustomErrorFunc);
 gl2d::setUserDefinedData(youData); //optional
 ```
 
+## Transforms
+
+Whenever a method requests a transform as a vec4, it is encoded as X, Y, Width, and Height.
+Example: 
+
+```cpp
+renderer.renderRectangle(glm::vec4{200, 350, 25,25}, Colors_Orange);
+//renders an orange rectangle, 200 pixels from the left of the window, 350 pixels from the top of the window, with 25 by 25 pixels size.
+```
+
 ## Features
 
 - **Drawing Shapes:**
