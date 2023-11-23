@@ -8,6 +8,10 @@
 
 GL2D is a C++ library providing functionality for 2D graphics using OpenGL. It includes features such as drawing shapes with rotation, texture transparency, text rendering with fonts and shadows, camera manipulation, shaders, Vsync control, texture atlases, frame buffer rendering, and a particle system with custom shaders.
 
+## Installing
+
+GL2D is a header-only library! You only need to copy the header and the cpp file to use it. You can also optionally copy the particle system files if you want to also use that. You also need the dependencies described below but don't worry you also have them in this repo so you can copy them from here! You can also use the CMake provided!
+
 ## Dependencies
 
 - [GLEW](https://github.com/nigels-com/glew) (or any loader of your choice)
