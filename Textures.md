@@ -13,3 +13,41 @@ Note that the pixelated parameter basically means Nearest Neighbour filtering or
 ---
 **Note that you have to call cleanup to clear the GPU data!!!**
 ---
+
+## Texture atlases
+
+A texture atlas is basically multiple textures into a single texture. This library allows you to specify the uv coordinates to sample your texture form when rendering a texture. I have however 2 helper classes to more easily use a texture atlas: 
+TextureAtlas and TextureAtlasPadding. I also have just function versions of those classes: computeTextureAtlas and computeTextureAtlasWithPadding.
+
+The first one is simple: TextureAtlas. xCount and yCount specify the number of cells in your texture. Than by typing .get(x,y,flip) you get the desired cell that you want. Example:
+
+We will use this sprites:
+
+![example](https://github.com/meemknight/photos/blob/master/sprites.png)
+
+```cpp
+
+//load the texture
+gl2d::Texture textureAtlas(RESOURCES_PATH "sprites.png");
+
+//prepare the atlas
+gl2d::TextureAtlas atlas(12, 12);
+
+//...
+
+//render
+renderer.renderRectangle({100,100,100,100}, textureAtlas, Colors_White, {}, 0, atlas.get(0, 2));
+
+```
+
+
+Result:
+
+
+
+
+
+
+
+
+
