@@ -19,7 +19,7 @@ renderer.renderRectangle(glm::vec4{200, 350, 25,25}, Colors_Orange);
 //renders an orange rectangle, 200 pixels from the left of the window, and 350 pixels from the top of the window, with a 25 by 25 pixels size.
 ```
 
-## parameters
+## Parameters
 
 - transform: explained above, please read :D
 - texture: texture to be applied to the rectangle. A separate section on those.
