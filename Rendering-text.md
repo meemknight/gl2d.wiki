@@ -21,3 +21,5 @@ Now you can render text!
 
 ## Functions
 
+- renderText renders text
+
