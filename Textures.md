@@ -52,6 +52,23 @@ Now texture atlases have a problem. If 2 neighboring elements are glued together
 
 ![result](https://github.com/meemknight/photos/blob/master/example4.jpg)
 
+To solve this problem, I created the loadFromFileWithPixelPadding and TextureAtlasPadding class that automatically loads your atlas and adds pixel padding to your elements. So, you need to load a texture with a ...WithPixelPadding method and use the TextureAtlasPadding to get the atlas element.
+I recommend you to always do this so you avoid the visual artifacts.
 
+blockSize: means the size of an atlas element in pixels
+
+Also, TextureAtlasPadding takes the full texture size in pixels as a bonus parameter.
+
+The API will probably change in the future for more consistency.
+
+```cpp
+gl2d::Texture textureAtlas;
+textureAtlas.loadFromFileWithPixelPadding(RESOURCES_PATH "sprites.png", 80); //the character is 80 pixels in size
+gl2d::TextureAtlasPadding atlas(12, 12, textureAtlas.GetSize().x, textureAtlas.GetSize().y);
+
+renderer.renderRectangle({100,100,100,100}, textureAtlas, Colors_White, {}, 0, atlas.get(0, 2));
+```
+
+The result is the same as above.
 
 
