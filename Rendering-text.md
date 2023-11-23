@@ -47,7 +47,7 @@ Pacing and lineSpace are influenced by size
 
 ## Example
 
-![example](https://github.com/meemknight/photos/blob/master/example1.jpg)
+![example](https://github.com/meemknight/photos/blob/master/example2.jpg)
 
 ```cpp
 renderer.renderText({300,100}, "Hello world", f, Colors_White);
