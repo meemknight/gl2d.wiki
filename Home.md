@@ -61,36 +61,6 @@ renderer.renderRectangle(glm::vec4{200, 350, 25,25}, Colors_Orange);
 //renders an orange rectangle, 200 pixels from the left of the window, 350 pixels from the top of the window, with 25 by 25 pixels size.
 ```
 
-## Features
-
-- **Drawing Shapes:**
-    - Color and Texture Transparency
-
-- **Text Rendering:**
-    - Fonts
-    - Shadows
-    - Customizable Size and Spacing
-
-- **Camera:**
-    - Position
-    - Rotation
-    - Zoom
-
-- **Shaders:**
-    - Custom Shader Programs
-
-- **Texture Handling:**
-    - Texture Loading
-    - Texture Atlases
-
-- **Frame Buffer:**
-    - Rendering to Screen or Texture
-
-- **Particle System:**
-    - Custom Shaders
-    - Particles can have various flags and emit other particles.
-    - Pixelate Effect
-
 ## Complete example:
 
 ```cpp
@@ -146,4 +116,35 @@ int main()
 	return 0;
 }
 ```
+
+
+## Features
+
+- **Drawing Shapes:**
+    - Color and Texture Transparency
+
+- **Text Rendering:**
+    - Fonts
+    - Shadows
+    - Customizable Size and Spacing
+
+- **Camera:**
+    - Position
+    - Rotation
+    - Zoom
+
+- **Shaders:**
+    - Custom Shader Programs
+
+- **Texture Handling:**
+    - Texture Loading
+    - Texture Atlases
+
+- **Frame Buffer:**
+    - Rendering to Screen or Texture
+
+- **Particle System:**
+    - Custom Shaders
+    - Particles can have various flags and emit other particles.
+    - Pixelate Effect
 
