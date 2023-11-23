@@ -26,7 +26,6 @@ int main()
 {
     gl2d::init();
     // Your code here
-
     gl2d::clearnup(); // Clean up before exiting if needed (the os will also do that for you)
     return 0;
 }
@@ -37,5 +36,100 @@ int main()
 
 GL2D provides a default error function that writes to the console. You can set a custom error function using:
 
+```cpp
 
+void yourCustomErrorFunc(const char* msg, void *userDefinedData)
+{
+	std::cerr << "gl2d error: " << msg << "\n";
+}
+//...
+gl2d::setErrorFuncCallback(yourCustomErrorFunc);
+gl2d::setUserDefinedData(youData); //optional
+```
+
+## Features
+
+- **Drawing Shapes:**
+    - Color and Texture Transparency
+
+- **Text Rendering:**
+    - Fonts
+    - Shadows
+    - Customizable Size and Spacing
+
+- **Camera:**
+    - Position
+    - Rotation
+    - Zoom
+
+- **Shaders:**
+    - Custom Shader Programs
+
+- **Texture Handling:**
+    - Texture Loading
+    - Texture Atlases
+
+- **Frame Buffer:**
+    - Rendering to Screen or Texture
+
+- **Particle System:**
+    - Custom Shaders
+    - Particles can have various flags and emit other particles.
+    - Pixelate Effect
+
+## Complete example:
+
+```cpp
+#include <glad/glad.h>
+#include <glfw/glfw3.h>
+#include "gl2d/gl2d.h"
+
+int main()
+{
+	// Initialize GLFW
+	glfwInit();
+	GLFWwindow *window = glfwCreateWindow(840, 640, "Window", nullptr, nullptr);
+	glfwMakeContextCurrent(window);
+	gladLoadGLLoader((GLADloadproc)(glfwGetProcAddress));
+
+	// Initialize gl2d
+	gl2d::init();
+	gl2d::Renderer2D renderer;
+	renderer.create();
+
+	// Load resources example
+	//gl2d::Font font(RESOURCES_PATH "roboto_black.ttf");
+	//gl2d::Texture texture(RESOURCES_PATH "test.jpg");
+
+	// Main loop
+	while (!glfwWindowShouldClose(window))
+	{
+		//very important, don't forget to call renderer.updateWindowMetrics, 
+		//this is probably the thing that I forget most often
+		int w = 0; int h = 0;
+		glfwGetWindowSize(window, &w, &h);
+		renderer.updateWindowMetrics(w, h);
+
+		// Handle input and update
+
+		// Clear screen
+		renderer.clearScreen({0.1, 0.2, 0.6, 1});
+
+		// Render objects
+		renderer.renderRectangle({100, 250, 100, 100}, Colors_White, {}, 0);
+		//renderer.renderRectangle({100, 100, 100, 100}, texture, Colors_White, {}, 0);
+		// Add more rendering here...
+
+		// Flush renderer (dump your rendering into the screen)
+		renderer.flush();
+
+		// Swap buffers and poll events
+		glfwSwapBuffers(window);
+		glfwPollEvents();
+	}
+
+	//cleanup if you want, no need for it here tho.
+	return 0;
+}
+```
 
