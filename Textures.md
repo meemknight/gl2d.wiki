@@ -43,7 +43,7 @@ renderer.renderRectangle({100,100,100,100}, textureAtlas, Colors_White, {}, 0, a
 
 Result:
 
-![result](https://github.com/meemknight/photos/blob/master/example3.png)
+![result](https://github.com/meemknight/photos/blob/master/example3.jpg)
 
 
 
