@@ -3,7 +3,18 @@ I will also add the examples here:
 
 ## Initialization
 
-Every frame I do this:
+This is how to load the library:
+
+```cpp
+gl2d::init();
+
+gl2d::setVsync(1); //optional
+
+gl2d::Renderer2D renderer; //please just make an instance of the object don't allocate it on the heap for no reason :D
+renderer.create();
+```
+
+In every frame, I do this:
 
 ```cpp
 int w = 0; int h = 0;
@@ -12,6 +23,14 @@ renderer.updateWindowMetrics(w, h);
 renderer.clearScreen({0.1,0.2,0.6,1});
 ```
 
+Don't forget to clear the resources if needed:
+
+```cpp
+renderer.cleanup(); 
+texture.cleanup();
+font.cleanup();
+gl2d::clearnup();
+```
 
 ## Shapes and Outlines
 
