@@ -16,6 +16,11 @@ renderer.clearScreen({0.1,0.2,0.6,1});
 ## Shapes and Outlines
 
 ```cpp
+
+//initialization:
+gl2d::Texture texture(RESOURCES_PATH "test.jpg");
+//
+
 renderer.renderRectangle({100,350, 100, 100}, texture, {1,1,1,1}, {}, r);
 renderer.renderRectangleOutline({100,350, 100, 100}, {1,1,1,0.5}, 10, {}, r);
 			
@@ -30,4 +35,34 @@ renderer.renderCircleOutline({500,200}, Colors_Orange, 100);
 ![](https://github.com/meemknight/photos/blob/master/example5.jpg)
 
 
+## Texture Atlases
 
+Note that I am using 'loadFromFileWithPixelPadding' and 'TextureAtlasPadding' but you can also use 'loadFromFile' and 'TextureAtlas'. See Textures section.
+
+```cpp
+
+//initialization
+gl2d::Texture playerSprite;
+playerSprite.loadFromFileWithPixelPadding(RESOURCES_PATH "sprites.png", 80); //the character is 80 pixels in size
+gl2d::TextureAtlasPadding atlas(12, 12, playerSprite.GetSize().x, playerSprite.GetSize().y);
+//
+
+static int pos = 0;
+static float timer = 0;
+			
+timer += deltaTime;
+if (timer > 0.08)
+{
+	timer -= 0.08;
+	pos++;
+}
+			
+pos %= 7;
+
+renderer.renderRectangle({100,100,200,200}, playerSprite,
+	Colors_White, {}, 0, atlas.get(1 + pos , 0));
+
+
+```
+
+![](https://github.com/meemknight/photos/blob/master/example6.jif)
