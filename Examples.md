@@ -81,3 +81,21 @@ renderer.renderRectangle({300,300,100,100}, c);
 
 ![](https://github.com/meemknight/photos/blob/master/example7.jpg)
 
+## 9 Patches
+
+9 Patches are used for UI and basically cut your texture in a way that allows for it to be resized while keeping the border not stretched. You should use 'render9Patch2' because 'render9Patch' is an old implementation. The inner_texture_coords parameter specifies where to cut the texture (the inner rect). The inner rect will be stretched while the outer rects will be drawn repeatedly.
+
+```cpp
+renderer.renderRectangle({50,50,100,100}, button);
+
+renderer.render9Patch2({50,160,100,190}, Colors_White,
+	{}, 0, button, GL2D_DefaultTextureCoords, {0.2,0.8,0.8,0.2});
+
+renderer.render9Patch2({200, 50, 100, 300}, Colors_White, 
+	{}, 0, button, GL2D_DefaultTextureCoords, {0.2,0.8,0.8,0.2});
+
+renderer.render9Patch2({400, 150, 300, 100}, Colors_White, 
+	{}, 0, button, GL2D_DefaultTextureCoords, {0.2,0.8,0.8,0.2});
+```
+
+![](https://github.com/meemknight/photos/blob/master/example8.jpg)
