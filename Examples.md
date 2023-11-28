@@ -66,3 +66,8 @@ renderer.renderRectangle({100,100,200,200}, playerSprite,
 ```
 
 ![](https://github.com/meemknight/photos/blob/master/example6.gif)
+
+## Gradients and Transparenct
+
+
+
