@@ -52,8 +52,9 @@ Now texture atlases have a problem. If 2 neighboring elements are glued together
 
 ![result](https://github.com/meemknight/photos/blob/master/example4.jpg)
 
+Note that this happens when the 2 neighbors are glued together. So If you have a space in your textures it is ok. So for the sprite that I am using here this is not necessary.
+
 To solve this problem, I created the loadFromFileWithPixelPadding and TextureAtlasPadding class that automatically loads your atlas and adds pixel padding to your elements. So, you need to load a texture with a ...WithPixelPadding method and use the TextureAtlasPadding to get the atlas element.
-I recommend you to always do this so you avoid the visual artifacts.
 
 blockSize: means the size of an atlas element in pixels
 
