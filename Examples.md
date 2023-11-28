@@ -67,7 +67,17 @@ renderer.renderRectangle({100,100,200,200}, playerSprite,
 
 ![](https://github.com/meemknight/photos/blob/master/example6.gif)
 
-## Gradients and Transparenct
+## Gradients and Transparency
 
+```cpp
+glm::vec4 colors[4] = {Colors_Orange,Colors_Orange ,Colors_Orange ,Colors_Orange};
+renderer.renderRectangle({90,90, 100, 100}, colors, {}, 30);
 
+renderer.renderRectangle({100,150, 100, 100}, {1,0,0,0.5});
+
+glm::vec4 c[4] = {Colors_Orange, Colors_Orange, Colors_Green, Colors_Blue};
+renderer.renderRectangle({300,300,100,100}, c);
+```
+
+![](https://github.com/meemknight/photos/blob/master/example7.jpg)
 
