@@ -3,7 +3,7 @@ I will also add the examples here:
 
 ## Initialization
 
-This is how to load the library:
+This is how to init the library:
 
 ```cpp
 gl2d::init();
