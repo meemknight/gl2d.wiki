@@ -81,6 +81,15 @@ renderer.renderRectangle({300,300,100,100}, c);
 
 ![](https://github.com/meemknight/photos/blob/master/example7.jpg)
 
+## Text Rendering
+
+```cpp
+renderer.renderText({300,100}, "Hello world", f, Colors_White);
+```
+
+![example](https://github.com/meemknight/photos/blob/master/example2.jpg)
+
+
 ## 9 Patches
 
 9 Patches are used for UI and basically cut your texture in a way that allows for it to be resized while keeping the border not stretched. You should use 'render9Patch2' because 'render9Patch' is an old implementation. The inner_texture_coords parameter specifies where to cut the texture (the inner rect). The inner rect will be stretched while the outer rects will be drawn repeatedly.
