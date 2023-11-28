@@ -23,7 +23,8 @@ renderer2D.popCamera(); //gets back to the previous camera
 
 ## Other things:
 
-glm::vec4 toScreen(const glm::vec4& transform): converts pixels to screen (top left) (bottom right), essentially applying the camera
-glm::vec4 getViewRect(): returns the view coordinates of the camera. Doesn't take rotation into account, only size and position!
+- glm::vec4 toScreen(const glm::vec4& transform): converts pixels to screen (top left) (bottom right), essentially applying the camera
+
+- glm::vec4 getViewRect(): returns the view coordinates of the camera. Doesn't take rotation into account, only size and position! This is what you can use for making a game like Terraria to not draw blocks that can't be seen. Add a bias to it because the floating point imprecisions seem to compound very quickly!
 
 
