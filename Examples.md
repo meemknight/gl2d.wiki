@@ -37,7 +37,7 @@ renderer.renderCircleOutline({500,200}, Colors_Orange, 100);
 
 ## Texture Atlases
 
-Note that I am using 'loadFromFileWithPixelPadding' and 'TextureAtlasPadding' but you can also use 'loadFromFile' and 'TextureAtlas'. See Textures section.
+Note that I am using 'loadFromFileWithPixelPadding' and 'TextureAtlasPadding' but you can also use 'loadFromFile' and 'TextureAtlas'. See [Texture Atlases](https://github.com/meemknight/gl2d/wiki/Textures#texture-atlases) section.
 
 ```cpp
 
@@ -65,4 +65,4 @@ renderer.renderRectangle({100,100,200,200}, playerSprite,
 
 ```
 
-![](https://github.com/meemknight/photos/blob/master/example6.jif)
+![](https://github.com/meemknight/photos/blob/master/example6.gif)
