@@ -14,7 +14,7 @@ GL2D is a very lightweight OpenGL 2D library and it is very very easy to integra
 
 ## Installing
 
-GL2D is a header-only library! You only need to copy the header and the cpp file to use it. You can also optionally copy the particle system files if you want to also use that. You also need the dependencies described below but don't worry you also have them in this repo so you can copy them from here! You can also use the CMake provided!
+GL2D is a header + source-only library! You only need to copy the header and the cpp file to use it. You can also optionally copy the particle system files if you want to also use that. You also need the dependencies described below but don't worry you also have them in this repo so you can copy them from here! You can also use the CMake provided!
 
 ## Dependencies
 
