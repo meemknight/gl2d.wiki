@@ -121,6 +121,10 @@ int main()
 }
 ```
 
+### Result:
+
+![](https://github.com/meemknight/photos/blob/master/example9.jpg)
+
 
 ## Features
 
