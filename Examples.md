@@ -102,7 +102,14 @@ renderer.renderRectangle({300,300,100,100}, c);
 
 ## Text Rendering
 
+To render text you need to load a .ttf file for the font.
+
+
 ```cpp
+gl2d::Font f(RESOURCES_PATH "arial.ttf");
+
+//...
+
 renderer.renderText({300,100}, "Hello world", f, Colors_White);
 ```
 
