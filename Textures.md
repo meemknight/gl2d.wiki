@@ -1,5 +1,7 @@
 ## The Texture class
 
+The texture class has only one member and it is the OpenGL texture ID. Think of it like a pointer to a GPU resource. So you can safely copy it around, it is just an unsigned int. You just have to be careful to call the clear method only once.
+
 - id: the OpenglId.
 - GetSize: returns the size (note, it asks OpenGL for the size so it is not extremely fast. Don't avoid it but certainly don't call it 10000 times if possible.
 - createFromBuffer: creates the texture from a buffer of pixels.
@@ -8,7 +10,7 @@
 - create1PxSquare: creates a 1by1 white texture. You can specify the color if you want.
 - createFromFileDataWithPixelPadding and loadFromFileWithPixelPadding are explained in the texture atlas section.
 
-Note that the pixelated parameter basically means Nearest Neighbour filtering or Linear filtering.
+Note that the pixelated parameter means Nearest Neighbour filtering or Linear filtering.
 
 ---
 **Note that you have to call cleanup to clear the GPU data!!!**
