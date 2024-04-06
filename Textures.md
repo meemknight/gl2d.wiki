@@ -98,7 +98,7 @@ renderer.render9Patch2({400, 150, 300, 100}, Colors_White,
 ## Reading back data
 
 Getting the texture dimensions or reading its data can easily be done.
-Note that getting the texture dimensions requires asking the driver and that can be slightly slow so it's probably ok to do it every frame but not inside a big for loop.
+Note that even getting the texture dimensions requires asking the driver and that can be slightly slow so it's probably ok to do it every frame but not inside a big for loop.
 
 ```cpp
 //returns the texture dimensions
