@@ -95,3 +95,36 @@ renderer.render9Patch2({400, 150, 300, 100}, Colors_White,
 ![](https://github.com/meemknight/photos/blob/master/example8.jpg)
 
 
+## Reading back data
+
+Getting the texture dimensions or reading its data can easily be done.
+Note that getting the texture dimensions requires asking the driver and that can be slightly slow so it's probably ok to do it every frame but not inside a big for loop.
+
+```cpp
+//returns the texture dimensions
+glm::ivec2 GetSize();
+
+//returns how much memory does the texture take (bytes),
+//used for allocating your buffer when using readTextureData
+//you can also optionally get the width and the height of the texture using outSize
+size_t getMemorySize(int mipLevel = 0, glm::ivec2 *outSize = 0);
+
+//reads the texture data back into RAM, you need to specify
+//the buffer to read into yourself, allocate it using
+//getMemorySize to know the size in bytes.
+//The data will be in RGBA format, one byte each component
+void readTextureData(void *buffer, int mipLevel = 0);
+
+//reads the texture data back into RAM
+//The data will be in RGBA format, one byte each component
+//You can also optionally get the width and the height of the texture using outSize
+std::vector<unsigned char> readTextureData(int mipLevel = 0, glm::ivec2 *outSize = 0);
+
+```
+
+
+
+
+
+
+
